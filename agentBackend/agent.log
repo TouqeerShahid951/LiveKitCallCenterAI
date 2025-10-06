@@ -1,0 +1,41 @@
+2025-09-29 14:50:21,103 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-09-29 14:50:21,114 - livekit.agents - INFO - starting worker
+2025-09-29 14:50:21,115 - livekit.agents - INFO - starting inference executor
+2025-09-29 14:50:21,119 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-09-29 14:50:21,133 - livekit.agents - INFO - initializing process
+2025-09-29 14:50:21,144 - livekit.agents - INFO - starting worker
+2025-09-29 14:50:21,149 - livekit.agents - INFO - starting inference executor
+2025-09-29 14:50:21,166 - livekit.agents - INFO - initializing process
+2025-09-29 14:50:24,499 - livekit.agents - DEBUG - initializing inference runner
+2025-09-29 14:50:24,499 - livekit.agents - DEBUG - initializing inference runner
+2025-09-29 14:50:24,517 - livekit.agents - DEBUG - initializing inference runner
+2025-09-29 14:50:24,517 - livekit.agents - DEBUG - initializing inference runner
+2025-09-29 14:50:30,848 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-09-29 14:50:30,856 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-09-29 14:50:30,871 - livekit.agents - INFO - starting worker
+2025-09-29 14:50:30,872 - livekit.agents - INFO - starting inference executor
+2025-09-29 14:50:30,888 - livekit.agents - INFO - starting worker
+2025-09-29 14:50:30,894 - livekit.agents - INFO - starting inference executor
+2025-09-29 14:50:30,897 - livekit.agents - INFO - initializing process
+2025-09-29 14:50:30,920 - livekit.agents - INFO - initializing process
+2025-09-29 14:50:31,902 - livekit.agents - DEBUG - inference runner initialized
+2025-09-29 14:50:31,971 - livekit.agents - DEBUG - inference runner initialized
+2025-09-29 14:50:34,589 - livekit.agents - DEBUG - initializing inference runner
+2025-09-29 14:50:34,589 - livekit.agents - DEBUG - initializing inference runner
+2025-09-29 14:50:34,619 - livekit.agents - DEBUG - initializing inference runner
+2025-09-29 14:50:34,619 - livekit.agents - DEBUG - initializing inference runner
+2025-09-29 14:50:39,718 - livekit.agents - DEBUG - inference runner initialized
+2025-09-29 14:50:39,718 - livekit.agents - DEBUG - inference runner initialized
+2025-09-29 14:50:39,719 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-09-29 14:50:39,720 - livekit.agents - INFO - process initialized
+2025-09-29 14:50:39,719 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-09-29 14:50:39,747 - livekit.agents - INFO - registered worker
+2025-09-29 14:50:39,783 - livekit.agents - DEBUG - inference runner initialized
+2025-09-29 14:50:39,783 - livekit.agents - DEBUG - inference runner initialized
+2025-09-29 14:50:39,784 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-09-29 14:50:39,785 - livekit.agents - INFO - process initialized
+2025-09-29 14:50:39,784 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-09-29 14:50:39,804 - livekit.agents - INFO - registered worker
+2025-09-29 14:50:56,304 - livekit.agents - INFO - received job request
+2025-09-29 14:50:56,308 - livekit.agents - INFO - initializing job runner
+2025-09-29 14:50:56,310 - livekit.agents - INFO - job runner initialized
